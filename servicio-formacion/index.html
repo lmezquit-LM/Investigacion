@@ -3,9 +3,9 @@
 :root{--blue:#0B3F5C;--green:#19B94B;--gold:#EAB51D;--ink:#18313d;--muted:#64777f;--line:#dbe4e6;--soft:#f4f7f7}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fff;font-family:Montserrat,'Avenir Next','Segoe UI',Arial,sans-serif;color:var(--ink)}
 .page{height:100vh;min-height:500px;padding:18px 14px 14px;display:flex;flex-direction:column;background:#fff}
-.card{border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 9px 26px rgba(11,63,92,.07)}
+.card{border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:none}
 .pill{border:1px solid var(--line);border-radius:999px;background:#fff;padding:7px 11px;font-size:11px;font-weight:800;color:var(--blue);cursor:pointer}
-.drawer{position:fixed;top:14px;right:14px;width:min(450px,44vw);height:calc(100vh - 28px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 38px rgba(11,63,92,.16);padding:18px 20px;transform:translateX(110%);transition:.25s ease;z-index:20;overflow:auto}
+.drawer{position:fixed;top:14px;right:14px;width:min(450px,44vw);height:calc(100vh - 28px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:none;padding:18px 20px;transform:translateX(110%);transition:.25s ease;z-index:20;overflow:auto}
 .drawer.open{transform:translateX(0)}.drawerClose{position:sticky;top:0;float:right;border:1px solid var(--line);background:#fff;border-radius:999px;width:30px;height:30px;padding:0;cursor:pointer;color:var(--blue);font-weight:800}
 .drawer h2{font-size:20px;color:var(--blue);margin:8px 0 6px}.drawer .meta{font-size:11px;color:var(--muted)}.drawer .entry{padding:11px 0;border-top:1px solid var(--line)}.drawer .entry b{font-size:12px}.drawer .entry div{font-size:11px;color:var(--muted);line-height:1.45;margin-top:3px}
 
